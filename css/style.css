@@ -1,0 +1,635 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000000;
+    /* font-family: Montserrat, Helvetica, Arial, sans-serif; */
+}
+
+/* **************************** Nav Bar ***************************** */
+
+header {
+    background-color: #000000;
+    height: 100px;
+}
+
+.navbar {
+    display: flex;
+}
+
+#menu {
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+}
+
+.nav-menu {
+    padding: 29px 0 0 47px;
+}
+
+#source {
+    padding-left: 7px;
+}
+
+.nav-delivery {
+    margin: 28px 18px 0;
+}
+
+.delivery {
+    width: 147px;
+    height: 42px;
+    background-color: #1c1816;
+    color: white;
+    border: 2px solid #EA002A;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delivery span {
+    display: flex;
+    padding: 7px 24px;
+    text-transform: uppercase;
+    font-size: 17px;
+    align-items: center;
+}
+
+.delivery h5 {
+    margin-left: 5px;
+    padding-top: 2px;
+    font-weight: 700;
+}
+
+.pickup {
+    width: 132px;
+    height: 42px;
+    background-color: #1c1816;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.pickup span {
+    display: flex;
+    padding: 7px 24px;
+    text-transform: uppercase;
+    font-size: 17px;
+    align-items: center;
+}
+
+.pickup h5 {
+    margin-left: 5px;
+    padding-top: 2px;
+    font-weight: 700;
+}
+
+.nav-bucket {
+    position: absolute;
+    right: 55px;
+    top: 31px;
+}
+
+#login {
+    width: 65px;
+    height: 37px;
+    text-transform: uppercase;
+    border-radius: 5px;
+    background-color: #EA002A;
+    border: 2px solid #EA002A;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.order {
+    width: 500px;
+    padding: 10px 0;
+    border-radius: 5px;
+    margin: 20px 0 0 380px;
+    border: none;
+    background-color: #EA002A;
+    color: white;
+    font-family: Helvetica, Arial, sans-serif;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+/* **************************** Explore Menu ***************************** */
+
+.explore {
+    display: inline-block;
+    color: white;
+    text-transform: uppercase;
+    font-size: 26px;
+    font-family: Helvetica, Arial, sans-serif;
+    margin: 40px 0 0 71px;
+    font-weight: bolder;
+}
+
+.zinger {
+    margin-top: 17px;
+    max-width: 100%;
+    height: 300px;
+    display: flex;
+
+}
+
+.zinger1 {
+    width: 192px;
+    height: 200px;
+    margin: 50px 0 0 67px;
+    border-radius: 50% 50% 3% 50%;
+    background-color: #1c1816;
+    cursor: pointer;
+    transition: .4s ease all;
+}
+
+#zingers {
+    width: 190px;
+    height: 152px;
+    padding-left: 6px;
+}
+
+.value2 {
+    font-size: 1rem;
+    font-weight: 500;
+    font-family: National2Regular;
+    margin-bottom: .5rem;
+    line-height: 1.2;
+    color: white;
+    padding-left: 47px;
+}
+
+.zinger2 {
+    width: 192px;
+    height: 200px;
+    margin: 50px 0 0 40px;
+    border-radius: 50% 50% 3% 50%;
+    background-color: #1c1816;
+    cursor: pointer;
+    transition: .4s ease all;
+}
+
+#chicken {
+    width: 190px;
+    height: 152px;
+    padding-left: 6px;
+}
+
+.combos {
+    font-size: 1rem;
+    font-weight: 500;
+    font-family: National2Regular;
+    margin-bottom: .5rem;
+    line-height: 1.2;
+    color: white;
+    padding-left: 28px;
+}
+
+.zinger3 {
+    width: 192px;
+    height: 200px;
+    margin: 50px 0 0 40px;
+    border-radius: 50% 50% 3% 50%;
+    background-color: #1c1816;
+    cursor: pointer;
+    transition: .4s ease all;
+}
+
+#sandwitch {
+    width: 190px;
+    height: 152px;
+    padding-left: 6px;
+}
+
+.promotion {
+    font-size: 1rem;
+    font-weight: 500;
+    font-family: National2Regular;
+    margin-bottom: .5rem;
+    line-height: 1.2;
+    color: white;
+    padding-left: 62px;
+}
+
+.zinger4 {
+    width: 192px;
+    height: 200px;
+    margin: 50px 0 0 40px;
+    border-radius: 50% 50% 3% 50%;
+    background-color: #1c1816;
+    cursor: pointer;
+    transition: .4s ease all;
+}
+
+#drink {
+    width: 190px;
+    height: 152px;
+    padding-left: 6px;
+}
+
+.boxes {
+    font-size: 1rem;
+    font-weight: 500;
+    font-family: National2Regular;
+    margin-bottom: .5rem;
+    line-height: 1.2;
+    color: white;
+    padding-left: 47px;
+}
+
+.zinger5 {
+    width: 192px;
+    height: 200px;
+    margin: 50px 0 0 43px;
+    border-radius: 50% 50% 3% 50%;
+    background-color: #1c1816;
+    cursor: pointer;
+    transition: .4s ease all;
+}
+
+.zinger1:hover,
+.zinger2:hover,
+.zinger3:hover,
+.zinger4:hover,
+.zinger5:hover {
+    transform: translateY(-16px);
+}
+
+#bottle {
+    width: 190px;
+    height: 152px;
+    padding-left: 6px;
+}
+
+.sharing {
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: .5rem;
+    line-height: 1.2;
+    color: white;
+    padding-left: 70px;
+}
+
+/* **************************** Best Sellers ***************************** */
+
+.krunch {
+    width: 88.8%;
+    height: 390px;
+    display: flex;
+    margin: 20px auto;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    white-space: nowrap;
+    scrollbar-width: none;
+}
+
+.krunch1 {
+    width: 295px;
+    height: 370px;
+    margin-top: 5px;
+    background-color: #1c1816;
+    cursor: pointer;
+}
+
+.kfc-box {
+    margin-left: 120px;
+}
+
+.box1 {
+    display: inline-block;
+    width: 16px;
+    height: 24px;
+    background-color: #EA002A;
+    gap: 8px;
+}
+
+#heading {
+    color: white;
+    font-size: 26px;
+    font-family: National2CondensedBold;
+    padding: 8px 0 10px 16px;
+}
+
+#krunch12 {
+    width: 288px;
+    height: 290px;
+}
+
+.krunch2 {
+    width: 295px;
+    height: 370px;
+    margin: 5px 0 0 22px;
+    background-color: #1c1816;
+    cursor: pointer;
+}
+
+#krunch21 {
+    width: 300px;
+    height: 290px;
+}
+
+/* **************************** Top Deals ***************************** */
+
+.twister {
+    width: 100%;
+    height: 475px;
+    margin-top: 15px;
+    margin-bottom: 60px;
+    display: flex;
+}
+
+.kfc-twister {
+    padding-left: 105px;
+}
+
+.twister1 {
+    width: 270px;
+    height: 450px;
+    margin: 5px 0 0 69px;
+    background-color: #1c1816;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#twister11 {
+    width: 240px;
+    height: 250px;
+    padding-left: 20px;
+    transition: .5s ease;
+}
+
+#twister11:hover {
+    transform: scale(1.1);
+}
+
+.twister h5 {
+    color: white;
+    font-size: 20px;
+    margin-left: 15px;
+    padding-top: 5px;
+    font-weight: 700;
+}
+
+.twister p {
+    margin-left: 15px;
+    padding: 8px 0 10px 0;
+    font-weight: 300;
+    color: white;
+}
+
+.twister h4 {
+    color: white;
+    font-weight: 700;
+    font-size: 18px;
+    margin-left: 15px;
+    padding-top: 8px;
+}
+
+.add span {
+    display: inline-block;
+    width: 131px;
+    height: 35px;
+    border: 1px solid #EA002A;
+    text-transform: uppercase;
+    font-size: 13px;
+    text-align: center;
+    padding: 10px 0;
+    margin: 20px 0 0 73px;
+    border-radius: 8px;
+    color: white;
+    background-color: #EA002A;
+    font-weight: 700;
+    transition: .4s ease;
+}
+
+.add span:hover {
+    color: #EA002A;
+    background-color: white;
+}
+
+.twister2 {
+    width: 270px;
+    height: 450px;
+    margin: 5px 0 0 14px;
+    background-color: #1c1816;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#twister21 {
+    width: 240px;
+    height: 250px;
+    padding-left: 20px;
+    transition: .5s ease;
+}
+
+#twister21:hover {
+    transform: scale(1.1);
+}
+
+.twister3 {
+    width: 270px;
+    height: 450px;
+    margin: 5px 0 0 14px;
+    background-color: #1c1816;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#twister31 {
+    width: 260px;
+    height: 245px;
+    padding-left: 20px;
+    transition: .3s ease;
+}
+
+#twister31:hover {
+    transform: scale(1.1);
+}
+
+.twister4 {
+    width: 270px;
+    height: 450px;
+    margin: 5px 0 0 14px;
+    background-color: #1c1816;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#twister41 {
+    width: 250px;
+    height: 245px;
+    padding-left: 14px;
+    transition: .3s ease;
+}
+
+#twister41:hover {
+    transform: scale(1.1);
+}
+
+/* **************************** Images ***************************** */
+
+.image {
+    width: 100%;
+    height: 380px;
+    margin-top: 70px;
+}
+
+#image1 {
+    width: 550px;
+    height: 330px;
+    margin: 30px 0 0 68px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#image2 {
+    width: 550px;
+    height: 330px;
+    margin: 30px 0 0 20px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.store {
+    width: 100%;
+    height: 355px;
+    margin-top: 3px;
+}
+
+.stores {
+    display: flex;
+}
+
+#image3 {
+    width: 550px;
+    height: 330px;
+    margin: 15px 0 0 68px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.stores1 {
+    width: 551px;
+    height: 330px;
+    margin: 15px 0 0 23px;
+    border-radius: 12px;
+    background-color: #1c1816;
+}
+
+#image4 {
+    width: 400px;
+    padding: 15px 0 0 160px;
+}
+
+.stores1 h5 {
+    font-size: 26px;
+    margin: 15px 0;
+    color: white;
+    padding: 0 20px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.stores button {
+    display: inline-block;
+    padding: 12px 31px;
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 7px;
+    color: white;
+    background-color: #EA002A;
+    border: none;
+    margin: 12px 0 0 170px;
+    cursor: pointer;
+}
+
+/* **************************** Footer ***************************** */
+
+.social {
+    width: 100%;
+    height: 110px;
+    background-color: #1c1816;
+    margin-top: 40px;
+}
+
+.social img {
+    padding: 30px 40px 0 440px;
+}
+
+.social i {
+    font-size: 30px;
+    background-color: white;
+    border-radius: 50%;
+    padding: 5px;
+    margin-left: 15px;
+}
+
+.social a {
+    text-decoration: none;
+}
+
+footer {
+    display: flex;
+    font-family: Raleway, sans-serif;
+    background-color: #1c1816;
+    gap: 100px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+ul {
+    list-style-type: none;
+    font-size: 18px;
+}
+
+li {
+    margin-top: 10px;
+    transition: .2s ease;
+}
+
+.about {
+    padding-left: 130px;
+}
+
+.contact {
+    margin-left: 25px;
+}
+
+.Terms {
+    margin-left: 130px;
+}
+
+.button {
+    margin-left: 30px;
+}
+
+li:hover {
+    color: #ea002a;
+}
+
+.footer1 {
+    width: 100%;
+    height: 120px;
+    font-family: 'Raleway', sans-serif;
+    background-color: #1c1816;
+}
+
+.footer1 p {
+    font-size: 18px;
+    padding-left: 90px;
+    padding-top: 55px;
+    color: white;
+}

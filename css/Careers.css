@@ -1,0 +1,492 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000000;
+    font-family: 'Raleway', Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: #000000;
+    height: 100px;
+}
+
+.navbar {
+    display: flex;
+}
+
+#menu {
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+}
+
+.nav-menu {
+    padding: 29px 0 0 47px;
+}
+
+#source {
+    padding-left: 7px;
+}
+
+.nav-delivery {
+    margin: 28px 18px 0;
+}
+
+.delivery {
+    width: 147px;
+    height: 42px;
+    background-color: #1c1816;
+    color: white;
+    border: 2px solid #EA002A;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delivery span {
+    display: flex;
+    padding: 7px 24px;
+    text-transform: uppercase;
+    font-size: 17px;
+    align-items: center;
+}
+
+.delivery h5 {
+    margin-left: 5px;
+    padding-top: 2px;
+    font-weight: 700;
+}
+
+.pickup {
+    width: 132px;
+    height: 42px;
+    background-color: #1c1816;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.pickup span {
+    display: flex;
+    padding: 7px 24px;
+    text-transform: uppercase;
+    font-size: 17px;
+    align-items: center;
+}
+
+.pickup h5 {
+    margin-left: 5px;
+    padding-top: 2px;
+    font-weight: 700;
+}
+
+.nav-bucket {
+    position: absolute;
+    right: 55px;
+    top: 31px;
+}
+
+#login {
+    width: 65px;
+    height: 37px;
+    text-transform: uppercase;
+    border-radius: 5px;
+    background-color: #EA002A;
+    border: 2px solid #EA002A;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+video {
+    margin: 0 75px;
+}
+
+#values {
+    color: white;
+    font-size: 35px;
+    font-weight: 700;
+    text-align: center;
+    margin: 100px 0 25px;
+}
+
+.believe {
+    width: 1140px;
+    height: 383px;
+    /* border: 1px solid white; */
+    margin: 15px auto;
+    display: flex;
+}
+
+.people {
+    width: 355px;
+    height: 363px;
+    /* border: 1px solid white; */
+    margin: 15px 0 0 20px;
+}
+
+.people img {
+    width: 353px;
+    height: 208px;
+}
+
+.people h2 {
+    color: white;
+    font-size: 28px;
+    font-weight: 700;
+    margin: 30px 0 15px;
+}
+
+.people p {
+    color: white;
+    font-size: 16px;
+    line-height: 23px;
+}
+
+.believes {
+    width: 1140px;
+    height: 383px;
+    /* border: 1px solid white; */
+    margin: 30px auto;
+    display: flex;
+}
+
+#everyone {
+    color: white;
+    font-size: 35px;
+    font-weight: 700;
+    text-align: center;
+    margin: 90px 0 50px;
+}
+
+.personal {
+    width: 720px;
+    height: 30px;
+    margin: auto;
+    margin-top: 30px;
+}
+
+#info {
+    display: flex;
+    margin-bottom: 22px;
+}
+
+#info i {
+    font-size: 30px;
+    color: white;
+}
+
+#info h2 {
+    color: white;
+    padding-left: 10px;
+}
+
+/* input Fields */
+
+.input-type {
+    display: flex;
+    justify-content: center;
+    height: 95px;
+}
+
+.input-group {
+    position: relative;
+    margin: 20px 12px;
+}
+
+.input-group label {
+    position: absolute;
+    top: 50%;
+    left: 5px;
+    transform: translateY(-50%);
+    font-size: 17px;
+    /* text-transform: uppercase; */
+    color: white;
+    padding: 0 5px;
+    pointer-events: none;
+    transition: .3s;
+}
+
+.input-group input {
+    width: 350px;
+    height: 65px;
+    font-size: 16px;
+    color: white;
+    padding: 0 10px;
+    background: #110f0d;
+    border: none;
+    border-bottom: 1.3px solid #fff;
+    outline: none;
+    border-radius: 10px 10px 0 0;
+}
+
+.input-group input:hover {
+    border-bottom: none;
+}
+
+.input-group input:focus {
+    border-bottom: 2px solid rgb(212, 32, 32);
+}
+
+.input-group input:focus~label,
+.input-group input:valid~label {
+    top: 15px;
+    font-size: 12px;
+}
+
+.input-data {
+    margin: 20px 12px;
+}
+
+.input-data label {
+    position: absolute;
+    top: 1929px;
+    left: 52%;
+    font-size: 13px;
+    color: white;
+}
+
+.input-data input {
+    width: 350px;
+    height: 70px;
+    border-radius: 10px 10px 0 0;
+    outline: none;
+    border: none;
+    border-bottom: 1.3px solid white;
+    background-color: #110f0d;
+    color: white;
+    padding: 15px 8px 0;
+    font-size: 17px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.input-data input:hover {
+    border-bottom: none;
+}
+
+.input-phone {
+    margin: 20px 12px 0 13px;
+    width: 350px;
+    height: 65px;
+    background-color: #110f0d;
+    border-bottom: 1px solid #fff;
+    /* padding: 5px; */
+    padding-top: 5px;
+    padding-left: 5px;
+    border-radius: 10px 10px 0 0;
+}
+
+.input-phone label {
+    display: block;
+    margin-bottom: 8px;
+    color: white;
+    font-size: 13px;
+    padding-left: 6px;
+    padding-top: 4px;
+}
+
+.country-code {
+    background-color: #110f0d;
+    color: white;
+    padding: 10px 10px 5px;
+    border-right: 2px solid white;
+    font-weight: 700;
+}
+
+.input-phone input {
+    /* flex-grow: 1; */
+    padding: 10px 10px 5px;
+    background-color: #110f0d;
+    border: none;
+    color: white;
+    outline: none;
+}
+
+.input-phone:hover {
+    border-bottom: none;
+}
+
+.input-phone:focus {
+    border-bottom: 2px solid #EA002A;
+}
+
+.application-terms {
+    width: 731px;
+    padding: 0 4px;
+    margin: 27px auto;
+    color: white;
+    line-height: 24px;
+}
+
+
+.controll-box {
+    width: 722px;
+    margin: auto;
+}
+
+/* The container */
+.container {
+    display: block;
+    position: relative;
+    padding-left: 32px;
+    padding-top: 2px;
+    cursor: pointer;
+    font-size: 14.5px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+/* Hide the browser's default checkbox */
+.container input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+
+/* Create a custom checkbox */
+.checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 20px;
+    width: 20px;
+    border: 2.5px solid #EA002A;
+    border-radius: 2px;
+    transition: .3s ease;
+}
+
+/* When the checkbox is checked, add a blue background */
+.container input:checked~.checkmark {
+    background-color: #EA002A;
+}
+
+/* Create the checkmark/indicator (hidden when not checked) */
+.checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+/* Show the checkmark when checked */
+.container input:checked~.checkmark:after {
+    display: block;
+}
+
+/* Style the checkmark/indicator */
+.container .checkmark:after {
+    left: 4px;
+    top: 0;
+    width: 5px;
+    height: 10px;
+    border: solid white;
+    border-width: 0 3px 3px 0;
+    -webkit-transform: rotate(45deg);
+    -ms-transform: rotate(45deg);
+    transform: rotate(45deg);
+}
+
+.button-container button {
+    display: block;
+    width: 358px;
+    height: 42px;
+    text-align: center;
+    margin: 38px auto;
+    cursor: pointer;
+    background-color: #ea002b44;
+    border: none;
+    font-size: 15px;
+    color: white;
+}
+
+/* Footer */
+.social {
+    width: 100%;
+    height: 110px;
+    /* border: 1px solid white; */
+    background-color: #1c1816;
+    margin-top: 40px;
+}
+
+.social img {
+    padding: 30px 40px 0 440px;
+}
+
+.social i {
+    font-size: 30px;
+    background-color: white;
+    border-radius: 50%;
+    padding: 5px;
+    margin-left: 15px;
+}
+
+.social a {
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    display: flex;
+    font-family: 'Raleway', sans-serif;
+    background-color: #1c1816;
+    gap: 100px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+ul {
+    list-style-type: none;
+    font-size: 18px;
+}
+
+li {
+    margin-top: 10px;
+    transition: .2s ease;
+}
+
+.about {
+    padding-left: 130px;
+}
+
+.contact {
+    margin-left: 25px;
+}
+
+.Terms {
+    margin-left: 130px;
+}
+
+.button {
+    margin-left: 30px;
+    /* padding-top: 30px; */
+}
+
+li:hover {
+    color: #ea002a;
+}
+
+.footer1 {
+    width: 100%;
+    height: 120px;
+    font-family: 'Raleway', sans-serif;
+    background-color: #1c1816;
+}
+
+.footer1 p {
+    font-size: 18px;
+    padding-left: 90px;
+    padding-top: 55px;
+    color: white;
+}

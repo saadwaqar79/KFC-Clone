@@ -1,0 +1,437 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #000000;
+}
+
+         /* **************************** Nav Bar *****************************  */
+
+header {
+    background-color: #000000;
+    height: 100px;
+}
+.navbar {
+    display: flex;
+}
+#menu {
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+}
+ .nav-menu {
+    padding: 29px 0 0 47px;
+ }
+#source {
+    padding-left: 7px;
+}
+.nav-delivery {
+    margin: 28px 18px 0;
+}
+.delivery {
+    width: 147px;
+    height: 42px;
+    background-color: #1c1816;
+    color: white;
+    border: 2px solid #EA002A;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delivery span {
+    display: flex;
+    padding: 7px 24px;
+    text-transform: uppercase;
+    font-size: 17px;
+    align-items: center;
+}
+
+.delivery h5 {
+    margin-left: 5px;
+    padding-top: 2px;
+    font-weight: 700;
+}
+.pickup {
+    width: 132px;
+    height: 42px;
+    background-color: #1c1816;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+.pickup span {
+    display: flex;
+    padding: 7px 24px;
+    text-transform: uppercase;
+    font-size: 17px;
+    align-items: center;
+}
+.pickup h5 {
+    margin-left: 5px;
+    padding-top: 2px;
+    font-weight: 700;
+}
+ .nav-bucket {
+    position: absolute;
+    right: 55px;
+    top: 31px;
+ }
+#login {
+    width: 65px;
+    height: 37px;
+    text-transform: uppercase;
+    border-radius: 5px;
+    background-color: #EA002A;
+    border: 2px solid #EA002A;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+}
+#us {
+    text-align: center;
+    color: white;
+    margin: 30px 0 50px;
+    font-size: 30px;
+    font-weight: 600;
+    font-family: 'National2CondensedBold', sans-serif;
+}
+         /* **************************** KFC Entered Pakistan *****************************  */
+.about {
+    height: 286px;
+    /* border: 1px solid white; */
+    margin: auto;
+    width: 1120px;
+    border-radius: 8px;
+    display: flex;
+    background-color: #1c1816;
+}
+.aboutus {
+    width: 610px;
+    height: 160px;
+    /* border: 1px solid white; */
+    margin: 40px 12px 0 30px;
+}
+.aboutus p {
+    color: white;
+    font-family: 'Raleway', sans-serif;
+    line-height: 25px;
+}
+.paragraph {
+    width: 421px;
+    height: 209px;
+    /* border: 1px dotted white; */
+    margin: 40px 0 0 12px;
+    border-radius: 5px;
+    background-color: #EA002A;
+}
+/* .paragraph1 {
+    width: 300px;
+    height: 120px;
+    border: 1px solid black;
+    margin: auto;
+} */
+.paragraph h4 {
+    color: white;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 800;
+    padding: 65px 40px;
+    line-height: 1.67;
+    font-family: 'National2CondensedBold', sans-serif;
+}
+
+         /* **************************** History *****************************  */
+
+.about1 {
+    height: 410px;
+    /* border: 1px solid white; */
+    margin: 50px auto;
+    width: 1120px;
+    border-radius: 8px;
+    /* display: flex; */
+    background-color: #1c1816;
+}
+.about1 img {
+    width: 390px;
+    height: 410px;
+    float: left;
+    padding: 30px;
+}
+.about1 h4 {
+    color: white;
+    font-size: 25px;
+    font-family: 'National2CondensedBold', sans-serif;
+    padding: 100px 0 15px 0;
+}
+.about1 p {
+    line-height: 25px;
+    color: white;
+    font-family: 'Raleway', sans-serif;
+    padding-right: 30px;
+}
+
+         /* **************************** The Story Of World *****************************  */
+
+#story {
+    color: white;
+    margin: 40px 0 58px 75px;
+    font-size: 25px;
+    font-family: 'National2CondensedBold', sans-serif;
+}
+.containers {
+    width: 1112px;
+    height: 220px;
+    margin: auto;
+    display: flex;
+ }
+.container {
+width: 201px;
+height: 209px;
+background-image: url(download\ \(3\).png);
+background-repeat: no-repeat;
+color: white;
+}
+#born {
+text-align: center;
+/* padding: 35px 25px 25px; */
+}
+#born h3 {
+font-size: 32px;
+font-weight: 900;
+/* padding: 35px 25px 25px; */
+padding-top: 30px;
+}
+#born p {
+font-size: 14px;
+padding: 10px 25px 25px;
+}
+#arrow {
+width: 20px;
+height: 18px;
+margin-top: 90px;
+}
+.contains {
+width: 885px;
+height: 220px;
+border: 1px solid black;
+margin: 23px auto;
+display: flex;
+}
+
+         /* **************************** Fast Facts *****************************  */
+
+.facts {
+    width: 100%;
+    height: 100px;
+    margin-top: 50px;
+    background-color: #1c1816;
+}
+.facts h3 {
+    padding: 50px 0 12px 75px;
+    color: white;
+    font-family: 'National2CondensedBold', sans-serif;
+    font-size: 25px;
+}
+
+.open {
+    width: 100%;
+    height: 330px;
+    background-color: #1c1816;
+    display: flex;
+    margin-bottom: 65px;
+}
+.open1 {
+    width: 280px;
+    height: 300px;
+    margin: 15px 0 0 28px;
+    font-family: sans-serif;
+}
+.open1 img {
+    padding: 40px 0 0 75px;
+}
+.open1 h2 {
+    padding: 7px 0 0 95px; 
+    color: white;
+    font-size: 35px;
+}
+.open1 p {
+    color: white;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+         /* **************************** Mitao Bhook *****************************  */
+
+.bhook {
+    width: 1120px;
+    height: 385px;
+    margin: auto;
+    background-color: #1c1816;
+    border-radius: 5px;
+}
+.bhook img {
+    width: 370px;
+    height: 210px;
+    margin-top: 40px;
+    margin-left: 370px;
+}
+.bhook p {
+    color: white;
+    text-align: center;
+    padding: 15px 80px;
+    font-size: 16px;
+    line-height: 25px;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 100;
+}
+
+         /* **************************** Images *****************************  */
+
+.since {
+    width: 1120px;
+    height: 286px;
+    margin: auto;
+    margin-top: 80px;
+    display: flex;
+    font-family: 'Raleway', sans-serif;
+
+}
+.since1 {
+    width: 546px;
+    height: 260px;
+    background-color: #1c1816;
+    border-radius: 7px;
+}
+.since1 img {
+    padding: 40px 0 0 145px;
+}
+.since1 p {
+    text-align: center;
+    color: white;
+    padding: 13px 26px;
+    line-height: 25px;
+}
+.since2 {
+    width: 546px;
+    height: 260px;
+    margin-left: 26px;
+    border-radius: 7px;
+    background-color: #1c1816;
+}
+.since2 img {
+    width: 255px;
+    height: 60px;
+    margin: 40px 0 35px 135px;
+}
+.since2 p {
+    text-align: center;
+    color: white;
+    padding: 13px 26px;
+    line-height: 25px;
+}
+.sinces {
+    width: 1120px;
+    height: 280px;
+    margin: auto;
+    display: flex;
+    font-family: 'Raleway', sans-serif;
+}
+.since3 {
+    width: 546px;
+    height: 260px;
+    border-radius: 7px;
+    background-color: #1c1816;
+}
+.since3 img {
+    padding: 40px 0 0 185px;
+}
+.since3 p {
+    text-align: center;
+    color: white;
+    padding: 13px 26px;
+    line-height: 25px;
+}
+.since4 {
+    width: 546px;
+    height: 260px;
+    background-color: #1c1816;
+    border-radius: 7px;
+    margin-left: 26px;
+}
+.since4 img {
+    padding: 40px 0 0 195px;
+}
+.since4 p {
+    text-align: center;
+    color: white;
+    padding: 13px 26px;
+    line-height: 25px;
+}
+.social {
+    width: 100%;
+    height: 110px;
+    background-color: #1c1816;
+    margin-top: 40px;
+}
+.social img {
+    padding: 30px 40px 0 440px;
+}
+.social i {
+    font-size: 30px;
+    background-color: white;
+    border-radius: 50%;
+    padding: 5px;
+    margin-left: 15px;
+}
+.social a {
+    text-decoration: none;
+}
+footer {
+    display: flex;
+    font-family: 'Raleway', sans-serif;
+    background-color: #1c1816;
+    gap: 100px;
+}
+a {
+    text-decoration: none;
+    color: white;
+}
+ul {
+    list-style-type: none;
+    font-size: 18px;
+}
+li {
+    margin-top: 10px;
+}
+.abouta {
+    padding-left: 130px;
+}
+.contact {
+    margin-left: 25px;
+}
+.Terms {
+    margin-left: 130px;
+}
+ .button {
+    margin-left: 30px;
+ }
+li:hover {
+    color: #ea002a;
+}
+.footer1 {
+    width: 100%;
+    height: 120px;
+    font-family: 'Raleway', sans-serif;
+    background-color: #1c1816;
+}
+.footer1 p {
+    font-size: 18px;
+    padding-left: 90px;
+    padding-top: 55px;
+    color: white;
+}
